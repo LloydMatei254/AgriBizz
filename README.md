@@ -37,3 +37,10 @@ AgriBizz/
       main.js
   AgriBizz.sln
   README.md
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 162621" src="https://github.com/user-attachments/assets/6ff19a15-f523-4e35-a75d-0234443cff1d" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 163246" src="https://github.com/user-attachments/assets/c3e74e2f-0c6b-4447-b3c0-f4a98aa4bea1" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 162725" src="https://github.com/user-attachments/assets/eb26f565-eadb-4756-ba57-28e872ee5ad9" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 162713" src="https://github.com/user-attachments/assets/411ffbec-17ce-4798-914b-1e4e92ba801c" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 162655" src="https://github.com/user-attachments/assets/58da0346-e700-49ec-8636-01bd8bc4ee8c" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 162642" src="https://github.com/user-attachments/assets/d05b80c5-84df-4c2d-ba14-be14852090b2" />
