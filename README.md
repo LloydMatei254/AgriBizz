@@ -38,9 +38,11 @@ AgriBizz/
   AgriBizz.sln
   README.md
 
-<img width="1920" height="1080" alt="Screenshot 2026-12-03 162621" src="https://github.com/user-attachments/assets/6ff19a15-f523-4e35-a75d-0234443cff1d" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-03 163246" src="https://github.com/user-attachments/assets/c3e74e2f-0c6b-4447-b3c0-f4a98aa4bea1" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-03 162725" src="https://github.com/user-attachments/assets/eb26f565-eadb-4756-ba57-28e872ee5ad9" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-03 162713" src="https://github.com/user-attachments/assets/411ffbec-17ce-4798-914b-1e4e92ba801c" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-03 162655" src="https://github.com/user-attachments/assets/58da0346-e700-49ec-8636-01bd8bc4ee8c" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-03 162642" src="https://github.com/user-attachments/assets/d05b80c5-84df-4c2d-ba14-be14852090b2" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 162621" src="https://github.com/user-attachments/assets/e24dc127-cc1e-4e3e-ae3d-84f6eacaad69" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 163246" src="https://github.com/user-attachments/assets/2a37c1aa-9fd7-4b2c-8cd0-0537b67fc888" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 162725" src="https://github.com/user-attachments/assets/719056ac-649d-470c-ab3a-795d812491fd" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 162713" src="https://github.com/user-attachments/assets/59fdd8eb-1341-41d2-9fe8-100b53f66226" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 162655" src="https://github.com/user-attachments/assets/177032a1-b748-44fa-b43f-9173396852d9" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 162642" src="https://github.com/user-attachments/assets/3021a77f-e8fe-4c43-a46b-8da4f9d7b7c1" />
+
+
